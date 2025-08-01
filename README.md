@@ -15,10 +15,10 @@
 1.  **Clone the repository:**
     ```bash
     git clone https://github.com/Roshan-504/She-Can-Foundation.git
-    cd She-Can-Foundation
     ```
 2.  **Install backend dependencies and Run:**
     ```bash
+    cd She-Can-Foundation
     cd backend
     npm install
     npm run dev
