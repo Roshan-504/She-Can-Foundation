@@ -21,7 +21,7 @@ function Navbar() {
                 <h1 className="text-2xl font-bold">SHE CAN FOUNDATION</h1>
                 <button
                 onClick={handleLogout}
-                className="flex items-center gap-2 bg-white text-red-600 px-4 py-2 rounded-md hover:bg-gray-100 transition-colors"
+                className="flex cursor-pointer items-center gap-2 bg-white text-red-600 px-4 py-2 rounded-md hover:bg-gray-100 transition-colors"
                 >
                 <LogOut className="w-5 h-5" /> Logout
                 </button>

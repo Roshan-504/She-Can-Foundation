@@ -31,7 +31,7 @@ const Leaderboard = () => {
       case 0: return <Trophy className="w-4 h-4" />;
       case 1: return <Medal className="w-4 h-4" />;
       case 2: return <Medal className="w-4 h-4" />;
-      default: return <span className="text-sm">{index + 1}</span>;
+      default: return <span className="text-black">{index + 1}</span>;
     }
   };
 
@@ -40,7 +40,7 @@ const Leaderboard = () => {
       case 0: return 'bg-yellow-500';
       case 1: return 'bg-gray-400';
       case 2: return 'bg-amber-700';
-      default: return 'bg-gray-200';
+      default: return 'bg-gray-400';
     }
   };
 
@@ -51,6 +51,7 @@ const Leaderboard = () => {
 
       {/* Main Content - flex-grow will make this take up all available space */}
       <main className="flex-grow container mx-auto px-4 py-8">
+        <h1 className='text-2xl text-center pb-2 font-bold '>Leaderboard</h1>
         <div className="bg-white border border-gray-200 rounded-lg shadow-sm overflow-hidden">
           {/* Table Header */}
           <div className="grid grid-cols-12 bg-gray-100 p-4 font-semibold text-black border-b border-gray-200">

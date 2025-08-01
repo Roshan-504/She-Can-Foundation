@@ -92,7 +92,7 @@ const Dashboard = () => {
               <DollarSign className="w-5 h-5 text-red-600" />
             </div>
             <div className="bg-gray-50 p-4 rounded-md">
-              <p className="text-2xl font-bold text-black">${user.donationsRaised.toLocaleString()}</p>
+              <p className="text-2xl font-bold text-black">${user.donationsRaised?.toLocaleString()}</p>
             </div>
             <p className="mt-3 text-sm text-gray-600">
               Your incredible impact on our cause

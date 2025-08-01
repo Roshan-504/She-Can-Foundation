@@ -25,6 +25,7 @@ const useAuthStore = create((set) => ({
             }
           })
         set({ token, user: response.data.user, isLoading: false })
+        console.log('User verified:', response.data.user)
       } catch (error) {
         set({ user: null, token: null, isLoading: false })
         localStorage.removeItem('token')
